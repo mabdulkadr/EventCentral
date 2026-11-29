@@ -1,4 +1,7 @@
 ﻿<#
+.TITLE
+    EventCentral-Collector
+
 .SYNOPSIS
     EventCentral Collector — Core engine for Windows Event Log collection.
 
@@ -20,11 +23,30 @@
       events.json      — structured event data (accumulated)
       last_scan.json   — scan state for incremental runs
 
-.INPUTS
-    None. This script takes parameters only.
+    Inputs: None. This script takes parameters only.
+    Outputs: Writes events.json (and last_scan.json) to -OutputPath.
 
-.OUTPUTS
-    Writes events.json (and last_scan.json) to -OutputPath.
+.TAGS
+    EventLog,Windows,WinRM,Monitoring,JSON
+
+.PLATFORM
+    Windows
+
+.PERMISSIONS
+    Run as Administrator for Security log and remote collection. Remote targets
+    need WinRM (Enable-PSRemoting -Force).
+
+.AUTHOR
+    Mohammad Abdelkader Omar
+
+.VERSION
+    1.0
+
+.CHANGELOG
+    1.0 - Initial release.
+
+.LASTUPDATE
+    2026-11-29
 
 .EXAMPLE
     .\EventCentral-Collector.ps1
@@ -52,12 +74,6 @@
 
     After collection, inject fresh data into EventCentral-Dashboard.html
     so it shows the latest events when opened directly from disk.
-
-.NOTES
-    Requires Windows PowerShell 5.1+. Run as Administrator for Security log
-    and remote collection. Remote targets need WinRM (Enable-PSRemoting -Force).
-    
-    For daily use, run the launcher:  .\Run-EventCentral.ps1
 
 .PARAMETER ComputerNames
     Devices to scan. Default: local machine.
@@ -104,7 +120,15 @@
 .PARAMETER ThrottleLimit
     Maximum number of parallel remote connections to the same device.
     Default: 10.
+
+.NOTES
+    Requires Windows PowerShell 5.1+. Run as Administrator for Security log
+    and remote collection. Remote targets need WinRM (Enable-PSRemoting -Force).
+
+    For daily use, run the launcher:  .\Run-EventCentral.ps1
 #>
+
+#Requires -Version 5.1
 
 [CmdletBinding()]
 param(

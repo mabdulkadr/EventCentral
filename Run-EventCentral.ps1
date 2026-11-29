@@ -1,4 +1,7 @@
 ﻿<#
+.TITLE
+    Run-EventCentral
+
 .SYNOPSIS
     EventCentral — collect Windows events, then open the dashboard.
 
@@ -16,6 +19,28 @@
       events.json                  Event archive (generated)
       last_scan.json               Scan state (generated)
 
+.TAGS
+    EventLog,Windows,Dashboard,Automation,Launcher
+
+.PLATFORM
+    Windows
+
+.PERMISSIONS
+    None for local collection; remote devices need WinRM and Administrator rights
+    (Enable-PSRemoting -Force).
+
+.AUTHOR
+    Mohammad Abdelkader Omar
+
+.VERSION
+    1.0
+
+.CHANGELOG
+    1.0 - Initial release.
+
+.LASTUPDATE
+    2026-11-29
+
 .EXAMPLE
     .\Run-EventCentral.ps1
 
@@ -30,7 +55,13 @@
     .\Run-EventCentral.ps1 -ScanScope Advanced -MaxEventsPerLog 2000
 
     Scan Advanced scope, up to 2000 events per log.
+
+.NOTES
+    Edit only the "⚙️ YOUR SETTINGS" section for daily use.
+    EventCentral-Collector.ps1 must be in the same folder.
 #>
+
+#Requires -Version 5.1
 
 [CmdletBinding()]
 param(
