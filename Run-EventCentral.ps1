@@ -8,7 +8,7 @@
 .DESCRIPTION
     This is the launcher AND your configuration file.
     All settings (devices, look-back window, log scope, thresholds, ...)
-    live in the "⚙️ YOUR SETTINGS" section below.
+    live in the "YOUR SETTINGS" section below.
     It runs EventCentral-Collector.ps1 to collect event logs,
     then opens the interactive HTML dashboard in your browser.
 
@@ -57,7 +57,7 @@
     Scan Advanced scope, up to 2000 events per log.
 
 .NOTES
-    Edit only the "⚙️ YOUR SETTINGS" section for daily use.
+    Edit only the "YOUR SETTINGS" section for daily use.
     EventCentral-Collector.ps1 must be in the same folder.
 #>
 
@@ -67,7 +67,7 @@
 param(
     # ── Command-line parameters (optional) ────────────────────
     # You don't need to touch anything here.
-    # Settings come from the "⚙️ YOUR SETTINGS" section below.
+    # Settings come from the "YOUR SETTINGS" section below.
     # These parameters are only used when you pass arguments on the
     # command line, e.g.:
     #     .\Run-EventCentral.ps1 -ComputerNames SRV01,SRV02 -Hours 48
@@ -84,7 +84,7 @@ param(
 )
 
 # ══════════════════════════════════════════════════════════════
-#  ⚙️  YOUR SETTINGS — change only this section
+# YOUR SETTINGS — change only this section
 # ══════════════════════════════════════════════════════════════
 #  This is the ONLY file you need to edit.
 #  Change a value below, save the file, then run:
