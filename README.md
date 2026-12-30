@@ -9,6 +9,7 @@ Collect Windows Event Logs from this PC and remote servers over WinRM (Windows R
 [![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B-5391FE?style=flat-square&logo=powershell&logoColor=white)](https://learn.microsoft.com/en-us/powershell/)
 [![Platform](https://img.shields.io/badge/Windows-10%2F11-0F172A?style=flat-square)](#️-requirements)
 [![Dashboard](https://img.shields.io/badge/Dashboard-Web-3B82F6?style=flat-square)](#-overview)
+[![CI](https://github.com/mabdulkadr/EventCentral/actions/workflows/ci.yml/badge.svg)](https://github.com/mabdulkadr/EventCentral/actions)
 [![License](https://img.shields.io/badge/License-MIT-F59E0B?style=flat-square)](#-license)
 
 </div>
@@ -198,6 +199,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how to propose changes.
 **Mohammad Abdelkader Omar**
 GitHub: [@mabdulkadr](https://github.com/mabdulkadr)
 Website: [momar.tech](https://momar.tech)
+
+Tool page: [EventCentral on momar.tech](https://www.momar.tech/p/eventcentral-dashboard-tool.html)
 
 ## 📄 License
 
